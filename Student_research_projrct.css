@@ -1,0 +1,144 @@
+ /* General Styles */
+ 
+ body {
+     font-family: 'Times New Roman', Times, serif;
+     margin: 0;
+     padding: 0;
+     background-color: #f4f4f4;
+     color: #333;
+ }
+ /* Header Styling */
+ 
+ header {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     text-align: center;
+     background: rgb(23, 177, 54);
+     color: white;
+     padding: 20px;
+     border-radius: 8px;
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+ }
+ /* Navigation Bar */
+ 
+ nav {
+     background-color: rgb(254, 102, 102);
+     padding: 10px 0;
+ }
+ 
+ nav ul {
+     list-style: none;
+     display: flex;
+     justify-content: center;
+     padding: 0;
+     margin: 0;
+ }
+ 
+ nav li {
+     margin: 0 15px;
+ }
+ 
+ nav a {
+     text-decoration: none;
+     color: bisque;
+     font-weight: bold;
+     padding: 10px 15px;
+     transition: 0.3s;
+     border-radius: 4px;
+ }
+ 
+ nav a:hover {
+     background-color: #444;
+ }
+ /* Main Content */
+ 
+ main {
+     display: flex;
+     justify-content: space-between;
+     padding: 20px;
+     max-width: 1000px;
+     margin: 20px auto;
+     background: white;
+     border-radius: 8px;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+ }
+ 
+ section {
+     flex: 2;
+ }
+ /* Image and Info Box */
+ 
+ figure {
+     text-align: center;
+     margin: 20px 0;
+ }
+ 
+ img {
+     cursor: pointer;
+     width: 250px;
+     /* Fixed width */
+     height: 200px;
+     /* Fixed height */
+     border-radius: 10px;
+     transition: transform 0.3s ease;
+     margin: 10px;
+     object-fit: cover;
+     /* Ensures the image covers the area without distortion */
+ }
+ 
+ img:hover {
+     transform: scale(1.05);
+ }
+ 
+ #info {
+     text-align: justify;
+     font-size: 16px;
+     font-weight: normal;
+     color: black;
+     padding: 15px;
+     border: 1px solid #ddd;
+     background-color: #f9f9f9;
+     border-radius: 6px;
+     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+     max-height: 300px;
+     overflow-y: auto;
+ }
+ /* Contact Table */
+ 
+ table {
+     width: 80%;
+     margin: 20px auto;
+     border-collapse: collapse;
+ }
+ 
+ th,
+ td {
+     padding: 10px;
+     border: 1px solid #ddd;
+     text-align: center;
+ }
+ 
+ th {
+     background-color: #2575fc;
+     color: white;
+ }
+ /* Footer */
+ 
+ footer {
+     text-align: center;
+     background-color: #222;
+     color: white;
+     padding: 15px;
+     border-radius: 8px;
+     margin-top: 20px;
+ }
+ 
+ #logo {
+     width: 60px;
+     /* Adjust the size as needed */
+     height: auto;
+     vertical-align: middle;
+     margin-right: 10px;
+     /* Space between logo and title */
+ }
